@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI 引用自检清单 · 占方建</title>
+<meta name="description" content="独立站 GEO 自检 12 条：实体感、证据链、主题闭环。逐条对照，9 条以上才具备被 AI 引用的基础条件。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root { --ink:#141414; --muted:#5f5c58; --paper:#faf8f4; --line:#e6e1d8; --accent:#c9481f; --dark:#17150f; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Inter','PingFang SC','Microsoft YaHei',sans-serif; background:var(--paper); color:var(--ink); line-height:1.65; }
+  .wrap { max-width:720px; margin:0 auto; padding:0 20px; }
+  h1,h2,h3 { font-family:'Fraunces','Songti SC',serif; font-weight:700; line-height:1.2; }
+  header { background:var(--dark); color:#f5f2ea; padding:48px 0 40px; border-bottom:6px solid var(--accent); }
+  header .kicker { color:#d9a08c; letter-spacing:.18em; font-size:12px; text-transform:uppercase; font-weight:600; }
+  header h1 { font-size:clamp(28px,6vw,44px); margin:12px 0 10px; }
+  header p { color:#cfc9bd; font-size:15px; }
+  section { padding:34px 0; border-bottom:1px solid var(--line); }
+  .label { font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); font-weight:600; margin-bottom:12px; }
+  h2 { font-size:22px; margin-bottom:12px; }
+  ol.check { list-style:none; counter-reset:c; display:grid; gap:10px; margin-top:14px; }
+  ol.check li { counter-increment:c; background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px 16px 14px 52px; position:relative; font-size:14.5px; color:var(--muted); }
+  ol.check li::before {
+    content:counter(c); position:absolute; left:14px; top:14px;
+    width:26px; height:26px; border-radius:50%; background:var(--accent-soft,#fbe9e1); color:var(--accent);
+    font-weight:700; font-size:13px; display:flex; align-items:center; justify-content:center;
+  }
+  ol.check strong { color:var(--ink); }
+  .quick { background:#fff; border:1px dashed #cdc5b8; border-radius:14px; padding:16px 18px; font-size:14px; color:var(--muted); }
+  footer { padding:24px 0 40px; text-align:center; color:#8a857c; font-size:12.5px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="kicker">GEO Self-Check · 12 Items</div>
+    <h1>AI 引用自检清单</h1>
+    <p>逐条对照打勾，超过 9 条才具备被 AI 引用的基础条件。依据 EP03–EP05：实体感 / 证据链 / 主题闭环。</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="label">01 · Entity 实体感</div>
+    <h2>先让 AI 确认你是谁</h2>
+    <ol class="check">
+      <li><strong>作者页有真人</strong>：姓名、照片、真实经历、服务过的客户类型，至少各 1 项。</li>
+      <li><strong>全站称呼统一</strong>：同一个品牌名/工作室名，不出现「团队」「小编」这类模糊身份。</li>
+      <li><strong>视觉体系统一</strong>：logo、主色、措辞风格在全部页面一致。</li>
+      <li><strong>每页留凭据</strong>：版权年份、联系邮箱/微信、备案信息，出现在页脚或关于页。</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="label">02 · Evidence 证据链</div>
+    <h2>让每一句观点都能被核对</h2>
+    <ol class="check" start="5">
+      <li><strong>观点有出处</strong>：关键论断能指出是谁说的（论文/官方文档/媒体），或链接可点。</li>
+      <li><strong>有数字</strong>：把「大幅提升」改成「从 X% 到 Y%」「N 天/N 个客户」。</li>
+      <li><strong>有时效标注</strong>：结论标注年份/版本，过期结论主动更新。</li>
+      <li><strong>来源可访问</strong>：外链有效无死链；引用文档不需要登录即可查看。</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="label">03 · Topical Authority 主题闭环</div>
+    <h2>从孤岛内容到主题网络</h2>
+    <ol class="check" start="9">
+      <li><strong>有 hub 页</strong>：每个核心主题有一个总览页，下挂若干细分文章。</li>
+      <li><strong>互链成网</strong>：spoke 之间、spoke 与 hub 双向内链，锚文本用具体词。</li>
+      <li><strong>覆盖完整</strong>：用户常问的 5 类问题，站内都有对应内容，不留空白。</li>
+      <li><strong>结构化数据齐全</strong>：含 JSON-LD（Organization/Article/FAQ），AI 抓取可直读。</li>
+    </ol>
+    <div class="quick" style="margin-top:18px;">
+      <strong>30 秒判据：</strong>AI 能不能一句话说清「你是谁、你凭什么说、你的依据在哪」？三句都答不上 → 先补实体感与证据链。<br />
+      站内搜任意关键词，能否看到互相引用的内容网络？看不到 → 先做闭环。
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    需要我帮你跑一遍诊断？<a href="index.html">回主页</a> 发我网址。<br />
+    © 2026 占方建 · 独立站 GEO 服务 · 深圳
+  </div>
+</footer>
+
+</body>
+</html>

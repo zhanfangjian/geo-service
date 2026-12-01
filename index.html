@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GEO × 独立站 AI 引用优化 · 占方建</title>
+<meta name="description" content="面向跨境电商独立站的 GEO（生成式引擎优化）服务：实体感、证据链、主题闭环三条线，让你的站被 ChatGPT / Perplexity / AI 搜索引用。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink: #141414; --muted: #5f5c58; --paper: #faf8f4; --line: #e6e1d8;
+    --accent: #c9481f; --accent-soft: #fbe9e1; --dark: #17150f;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: 'Inter', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background: var(--paper); color: var(--ink); line-height: 1.65;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-family: 'Fraunces', 'Songti SC', serif; font-weight: 700; line-height: 1.2; }
+
+  header {
+    background: var(--dark); color: #f5f2ea; padding: 56px 0 48px;
+    border-bottom: 6px solid var(--accent);
+  }
+  header .kicker { color: #d9a08c; letter-spacing: .18em; font-size: 12px; text-transform: uppercase; font-weight: 600; }
+  header h1 { font-size: clamp(34px, 7vw, 52px); margin: 14px 0 16px; }
+  header p.sub { color: #cfc9bd; font-size: 16px; max-width: 34em; }
+  .hero-meta { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
+  .chip {
+    border: 1px solid rgba(245,242,234,.28); border-radius: 999px; padding: 6px 14px;
+    font-size: 13px; color: #efe9dd;
+  }
+
+  section { padding: 44px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: none; }
+  .label { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 12px; }
+  h2 { font-size: clamp(24px, 5vw, 34px); margin-bottom: 18px; }
+  .lead { color: var(--muted); font-size: 16px; }
+
+  .lines { display: grid; gap: 14px; margin-top: 20px; }
+  .line-card {
+    background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px;
+    display: flex; gap: 16px; align-items: flex-start;
+  }
+  .line-card .no {
+    font-family: 'Fraunces', serif; font-size: 26px; color: var(--accent); line-height: 1; min-width: 34px;
+  }
+  .line-card h3 { font-size: 18px; margin-bottom: 6px; }
+  .line-card p { color: var(--muted); font-size: 14.5px; }
+
+  .scope { background: #fff; border: 1px dashed #cdc5b8; border-radius: 14px; padding: 18px 20px; margin-top: 18px; }
+  .scope ul { list-style: none; margin-top: 10px; }
+  .scope li { padding: 8px 0 8px 26px; position: relative; font-size: 14.5px; color: var(--muted); border-top: 1px solid var(--line); }
+  .scope li:first-child { border-top: none; }
+  .scope li::before { content: ''; position: absolute; left: 4px; top: 16px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  .scope strong { color: var(--ink); }
+
+  .cases { display: grid; gap: 14px; margin-top: 20px; }
+  .case {
+    background: #fff; border: 1px solid var(--line); border-left: 5px solid var(--accent);
+    border-radius: 12px; padding: 18px 20px;
+  }
+  .case .tag { font-size: 12px; color: var(--accent); font-weight: 600; letter-spacing: .06em; }
+  .case h3 { font-size: 18px; margin: 6px 0 8px; }
+  .case p { color: var(--muted); font-size: 14.5px; }
+  .case .note { margin-top: 10px; font-size: 12.5px; color: #8a857c; }
+
+  .cta { background: var(--dark); color: #f5f2ea; border-radius: 16px; padding: 30px 24px; text-align: center; margin-top: 20px; }
+  .cta h2 { color: #fff; font-size: 26px; }
+  .cta p { color: #cfc9bd; font-size: 14.5px; margin: 10px 0 18px; }
+  .btn {
+    display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
+    padding: 14px 28px; border-radius: 999px; font-weight: 600; font-size: 16px;
+  }
+  footer { padding: 26px 0 40px; text-align: center; color: #8a857c; font-size: 12.5px; }
+
+  @media (min-width: 640px) {
+    .cases { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="kicker">GEO × Cross-border Independent Sites</div>
+    <h1>让你的站，被 AI 写进答案</h1>
+    <p class="sub">我是占方建，做了二十年独立站与推广。现在专注一件事：把跨境电商独立站改造成 AI 愿意引用的「可信来源」——ChatGPT、Perplexity、Google AI Overviews 里的可见度。</p>
+    <div class="hero-meta">
+      <span class="chip">30+ 站实战</span>
+      <span class="chip">PHP / Node 全栈</span>
+      <span class="chip">SEO → GEO</span>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="label">The Problem · 问题</div>
+    <h2>AI 不引用你的站，不是内容少，是三样没做到位</h2>
+    <p class="lead">AI 检索和排序的是「能被验证的段落」。大多数独立站输在三处，而这三处都是可改造的工程问题，不是玄学。</p>
+    <div class="lines">
+      <div class="line-card">
+        <div class="no">01</div>
+        <div>
+          <h3>实体感</h3>
+          <p>作者页没有真人、全站称呼与视觉不统一、每页没有版权与联系凭据——AI 无法确认你是谁，就不敢引用。</p>
+        </div>
+      </div>
+      <div class="line-card">
+        <div class="no">02</div>
+        <div>
+          <h3>证据链</h3>
+          <p>每个观点都要挂出处、数字、时效。没有这三样的段落会被当成「正确废话」丢掉——谁都对，但谁都不信。</p>
+        </div>
+      </div>
+      <div class="line-card">
+        <div class="no">03</div>
+        <div>
+          <h3>主题闭环</h3>
+          <p>一百篇文章互不相连，就只是一百篇孤岛。把相关内容织成一张网，AI 才把你当作这个主题的权威来源。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="label">Scope · 服务口径</div>
+    <h2>我能交付什么，不能承诺什么</h2>
+    <p class="lead">先说清楚边界，比夸海口更专业。以下是我按过程指标工作的范围：</p>
+    <div class="scope">
+      <ul>
+        <li><strong>做：</strong>全站 GEO 结构诊断、作者与凭据体系、证据链改造、主题集群（hub &amp; spoke）搭建。</li>
+        <li><strong>做：</strong>面向 AI 抓取与引用的页面重构建议（结构化数据、引用规范、时效标注）。</li>
+        <li><strong>不做：</strong>保证「一定上首页」「保证被引用」——没有任何服务商能控制第三方 AI 的输出。</li>
+        <li><strong>口径：</strong>以「AI 引用次数、被引段落占比、收录与抓取频次」为复盘指标，逐月对照。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="label">Cases · 实战案例（脱敏）</div>
+    <h2>三类站的改造路径</h2>
+    <div class="cases">
+      <div class="case">
+        <div class="tag">A · 多城市服务页矩阵</div>
+        <h3>从「模板复制」到「各自有实体」</h3>
+        <p>几十个城市的落地页原本共用一套措辞，被判定为低差异内容。逐页补本地实体（地址、案例、资质、语言版本），每页形成独立可验证主体。</p>
+        <p class="note">* 案例细节涉及客户保密，此处仅描述改造方法与类别，不披露具体域名与数字。</p>
+      </div>
+      <div class="case">
+        <div class="tag">B · 多语言翻译服务站群</div>
+        <h3>1.4 万页的内容质量治理</h3>
+        <p>站群规模大、页面同质化风险高。建立「每页必含本地专属信息」的机制，配合逐页检测（死链、canonical、结构化数据），让每页成为可被单独引用的实体。</p>
+        <p class="note">* 检测规则库与分级机制已沉淀为可复用工具链。</p>
+      </div>
+      <div class="case">
+        <div class="tag">C · 品牌站 GEO 改造</div>
+        <h3>让产品结论「可挂证据」</h3>
+        <p>把「大幅提升了转化」这类正确废话，改成带出处、数字、时效的可验证段落；同时重组站内相关内容的互链闭环，提升主题权威度信号。</p>
+        <p class="note">* 改造前后对照以月度复盘形式向客户提供。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <div class="label" style="color:#d9a08c;margin-bottom:10px;">Contact · 合作</div>
+      <h2>想让你的站被 AI 引用？</h2>
+      <p>发我你的网址，我回一份《AI 引用自检清单》：三分钟内看清你缺哪几条，再决定要不要动手改。</p>
+      <a class="btn" href="checklist.html">领《AI 引用自检清单》· 12 条</a>
+      <p style="margin-top:14px;font-size:13px;">抖音 / 小红书 / 快手 / 视频号：跨境电商独立站笔记 · <a href="hub-spoke-template.html" style="color:#d9a08c;">hub-spoke 可抄模板</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 占方建 · 独立站 GEO 服务 · 深圳</div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "占方建 · 独立站 GEO 服务",
+  "description": "面向跨境电商独立站的 GEO 优化：实体感、证据链、主题闭环。",
+  "areaServed": "CN",
+  "knowsAbout": ["GEO", "SEO", "独立站", "AI 搜索优化"],
+  "founder": { "@type": "Person", "name": "占方建" }
+}
+</script>
+
+</body>
+</html>

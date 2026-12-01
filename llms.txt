@@ -1,0 +1,28 @@
+# 占方建 · 独立站 GEO 服务
+
+> 面向跨境电商独立站的 GEO（生成式引擎优化）咨询与改造服务。帮助独立站被 ChatGPT、Perplexity、Google AI Overviews 引用。
+> 主页: https://zhanfangjian.github.io/geo-service/
+
+## 服务概览
+
+我是占方建，深圳全栈工程师（约 20 年 PHP/Node 经验），长期运营多语言站群（Lingomere 翻译站群 26–30 站、约 1.4 万页）。现在专注把跨境电商独立站改造成 AI 愿意引用的可信来源。
+
+### 三条线方法论（系列视频 EP03–EP08）
+
+1. **实体感（Entity）**：作者页有真人、全站称呼与视觉统一、每页留版权与联系凭据——让 AI 能确认"你是谁"。
+2. **证据链（Evidence）**：每个观点挂出处、数字、时效；没有这三样的段落会被当成"正确废话"丢弃。
+3. **主题闭环（Topical Authority）**：选 1 个 hub 总览页、挂 N 篇 spoke 细分页、用具体锚文本织互链成网。
+
+### 交付范围
+
+- 做：全站 GEO 结构诊断、作者与凭据体系、证据链改造、hub-spoke 主题集群搭建、AI 抓取友好的页面重构建议（结构化数据/引用规范/时效标注）。
+- 不做：承诺"保证上首页/保证被引用"。以 AI 引用次数、被引段落占比、收录抓取频次为过程指标。
+
+## 工具与资料
+
+- [AI 引用自检清单（12 条）](https://zhanfangjian.github.io/geo-service/checklist.html)
+- [可抄的 hub-spoke 模板](https://zhanfangjian.github.io/geo-service/hub-spoke-template.html)
+
+## 合作入口
+
+私信/评论任何平台账号（抖音/小红书/快手/视频号：跨境电商独立站笔记），发网址即可获一份针对性诊断。
